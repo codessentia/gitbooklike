@@ -53,8 +53,7 @@
     "build": "lerna run build",
     "build:stream": "lerna run build --stream --loglevel=info",
     "clean": "lerna run clean",
-    "release": "git push origin main:release",
-    "preinstall": "node preinstall.js"
+    "release": "git push origin main:release"
   },
   "devDependencies": {
     "@eslint/js": "^9.16.0",
